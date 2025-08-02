@@ -1,0 +1,52 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: #ffffff;
+  color: #000000;
+  font-family: 'Urbanist', sans-serif;
+}
+
+header {
+  text-align: center;
+  padding: 2rem 1rem;
+}
+
+.title {
+  font-weight: 800;
+  font-size: 2.5rem;
+  text-transform: none;
+}
+
+main {
+  display: grid;
+  gap: 3rem;
+  padding: 2rem;
+  max-width: 800px;
+  margin: auto;
+}
+
+.product {
+  text-align: center;
+}
+
+.product img {
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+  border: 1px solid #000;
+}
+
+h2 {
+  font-weight: 800;
+}
+
+.contact {
+  text-align: center;
+}
+
+footer {
+  text-align: center;
+  padding: 1rem;
+  border-top: 1px solid #000;
+  font-size: 0.9rem;
+}
